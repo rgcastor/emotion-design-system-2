@@ -1,0 +1,102 @@
+/* Design tokens — Colors, typography, spacing
+  - Follow the design-agent mandates: use CSS variables, rem units, no px for font sizes
+  - Palette includes scales (50-900), semantic aliases, and surface/text aliases for consistent use
+  - Use aliases (e.g. --color-primary) in components, not raw hex values
+*/
+:root {
+  /* -----------------------
+    Color Palette (Scales)
+    ----------------------- */
+
+  /* Primary (teal/cyan scale) */
+  --color-primary-50:  #ecfeff;
+  --color-primary-100: #cffafe;
+  --color-primary-200: #a7f3fc;
+  --color-primary-300: #67e8f9;
+  --color-primary-400: #22d3ee;
+  --color-primary-500: #06b6d4;
+  --color-primary-600: #0891b2;
+  --color-primary-700: #075985;
+  --color-primary-800: #04364f;
+  --color-primary-900: #021824;
+
+  /* Accent / Secondary (warm orange scale) */
+  --color-accent-50:  #fff7ed;
+  --color-accent-100: #ffedd5;
+  --color-accent-200: #fed7aa;
+  --color-accent-300: #fdba74;
+  --color-accent-400: #fb923c;
+  --color-accent-500: #f97316;
+  --color-accent-600: #ea580c;
+  --color-accent-700: #c2410c;
+  --color-accent-800: #9a3412;
+  --color-accent-900: #7c2d12;
+
+  /* Neutral / Gray scale */
+  --color-neutral-50:  #f8fafc;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1f2937;
+  --color-neutral-900: #0f172a;
+
+  /* Semantic colors */
+  --color-success-100: #ecfdf5;
+  --color-success-500: #10b981;
+  --color-success-700: #047857;
+
+  --color-warning-100: #fffbeb;
+  --color-warning-500: #f59e0b;
+  --color-warning-700: #b45309;
+
+  --color-danger-100:  #fff1f2;
+  --color-danger-500:  #ef4444;
+  --color-danger-700:  #b91c1c;
+
+  /* -----------------------
+    Surfaces, Text & Borders (Aliases)
+    ----------------------- */
+  --bg-surface-100: var(--color-neutral-50);
+  --bg-surface-200: var(--color-neutral-100);
+  --bg-surface-300: var(--color-neutral-200);
+
+  --text-default: var(--color-neutral-900);
+  --text-muted: var(--color-neutral-500);
+  --border-default: var(--color-neutral-200);
+  --shadow-1: 0 1px 2px rgba(15,23,42,0.04);
+
+  /* -----------------------
+    Friendly Aliases (use these in components)
+    ----------------------- */
+  --color-primary: var(--color-primary-500);
+  --color-primary-hover: var(--color-primary-600);
+  --color-accent: var(--color-accent-500);
+  --color-success: var(--color-success-500);
+  --color-warning: var(--color-warning-500);
+  --color-danger: var(--color-danger-500);
+
+  /* -----------------------
+    Typography (rem) — keep existing tokens
+    ----------------------- */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+
+  --fw-regular: 400;
+  --fw-bold: 700;
+
+  --lh-tight: 1.1;
+  --lh-normal: 1.5;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+}
