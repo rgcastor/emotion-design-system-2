@@ -1,0 +1,44 @@
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--ds-text);
+  text-decoration: none;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.04em;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--ds-radius-sm);
+  transition: color var(--ds-transition), transform var(--ds-transition);
+}
+
+.nav-link:hover {
+  color: var(--ds-primary);
+  transform: translateY(-1px);
+}
+
+.nav-link--active {
+  color: var(--ds-primary);
+}
+
+.nav-link:focus-visible {
+  outline: 3px solid var(--ds-primary);
+  outline-offset: 3px;
+}
+
+/* Animated underline grows in on hover / active */
+.nav-link__underline {
+  display: block;
+  height: 2px;
+  background-color: var(--ds-primary);
+  border-radius: 1px;
+  width: 0;
+  margin-top: 2px;
+  transition: width var(--ds-transition);
+}
+
+.nav-link:hover .nav-link__underline,
+.nav-link--active .nav-link__underline {
+  width: 100%;
+}

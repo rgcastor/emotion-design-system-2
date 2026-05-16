@@ -99,4 +99,91 @@
   --space-2: 0.5rem;
   --space-3: 1rem;
   --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+
+  /* -----------------------
+    Earthy / Organic Palette
+    ----------------------- */
+
+  /* Sage (muted green) */
+  --color-sage-100: #e8ede4;
+  --color-sage-200: #cdd7c6;
+  --color-sage-300: #a8bc9c;
+  --color-sage-500: #6b8c5e;
+  --color-sage-700: #4a6340;
+  --color-sage-900: #2d3d27;
+
+  /* Blush (pink accent) */
+  --color-blush-100: #fce8ec;
+  --color-blush-200: #f7c8d0;
+  --color-blush-300: #f0a4b0;
+  --color-blush-500: #e07585;
+  --color-blush-700: #b84e5e;
+
+  /* Earth (warm brown / beige) */
+  --color-earth-50:  #fdf6ed;
+  --color-earth-100: #f5e6d0;
+  --color-earth-200: #e8cba8;
+  --color-earth-300: #d4a874;
+  --color-earth-500: #b07840;
+  --color-earth-700: #7a4f22;
+
+  /* Charcoal (deep neutrals) */
+  --color-charcoal-100: #e8e6e1;
+  --color-charcoal-300: #a09890;
+  --color-charcoal-500: #635a52;
+  --color-charcoal-700: #3d3630;
+  --color-charcoal-800: #2c2620;
+  --color-charcoal-900: #1e1a16;
+
+  /* -----------------------
+    DS Semantic Aliases (--ds-*)
+    Use these in all new components
+    ----------------------- */
+  --ds-bg:               var(--color-earth-50);
+  --ds-bg-card:          #ffffff;
+  --ds-text:             var(--color-charcoal-700);
+  --ds-text-muted:       var(--color-charcoal-300);
+  --ds-text-heading:     var(--color-charcoal-900);
+  --ds-border:           var(--color-earth-200);
+  --ds-primary:          var(--color-sage-500);
+  --ds-primary-hover:    var(--color-sage-700);
+  --ds-primary-text:     #ffffff;
+  --ds-secondary:        var(--color-earth-100);
+  --ds-secondary-hover:  var(--color-earth-200);
+  --ds-secondary-text:   var(--color-earth-700);
+  --ds-accent:           var(--color-blush-500);
+  --ds-accent-hover:     var(--color-blush-700);
+  --ds-accent-text:      #ffffff;
+  --ds-shadow:           0 2px 8px rgba(61, 54, 48, 0.10), 0 0 0 1px rgba(61, 54, 48, 0.04);
+  --ds-shadow-hover:     0 8px 24px rgba(61, 54, 48, 0.16), 0 2px 8px rgba(61, 54, 48, 0.08);
+  --ds-radius-sm:        0.5rem;
+  --ds-radius-md:        1rem;
+  --ds-radius-pill:      999px;
+  --ds-transition:       200ms ease;
+}
+
+/* -----------------------
+  Dark Mode — applied by ThemeToggle via data-theme="dark" on <html>
+  ----------------------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ds-bg:               var(--color-charcoal-900);
+  --ds-bg-card:          var(--color-charcoal-800);
+  --ds-text:             #e8ddd0;
+  --ds-text-muted:       var(--color-charcoal-300);
+  --ds-text-heading:     #f5ede0;
+  --ds-border:           var(--color-charcoal-700);
+  --ds-primary:          var(--color-sage-300);
+  --ds-primary-hover:    var(--color-sage-100);
+  --ds-primary-text:     var(--color-sage-900);
+  --ds-secondary:        var(--color-charcoal-700);
+  --ds-secondary-hover:  var(--color-charcoal-500);
+  --ds-secondary-text:   #e8ddd0;
+  --ds-accent:           var(--color-blush-300);
+  --ds-accent-hover:     var(--color-blush-200);
+  --ds-accent-text:      var(--color-charcoal-900);
+  --ds-shadow:           0 2px 8px rgba(0, 0, 0, 0.30), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --ds-shadow-hover:     0 8px 24px rgba(0, 0, 0, 0.40), 0 2px 8px rgba(0, 0, 0, 0.24);
 }
